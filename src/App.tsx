@@ -319,10 +319,7 @@ export default function App() {
         <div className="max-w-[1440px] mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <LogoIcon />
-            <div>
-              <div className="text-[#0f172a] text-[18px] font-bold leading-7">Advanced Mode</div>
-              <div className="text-[#64748b] text-[12px] leading-4">Developer &amp; Database Integration</div>
-            </div>
+            <div className="text-[#0f172a] text-2xl font-bold leading-7">autogenai</div>
           </div>
         </div>
       </header>
